@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "actigy-qa-sampling"
+version = "1.0.0"
+description = "Finite-batch QA sample sizes with exact error detection and approximate rate estimation, from Actigy BPO."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{name = "Actigy BPO"}]
+dependencies = []
+keywords = ["quality-assurance", "sampling", "hypergeometric", "sample-size"]
+classifiers = [
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Scientific/Engineering :: Mathematics",
+    "Environment :: Console",
+]
+
+[project.urls]
+Homepage = "https://actigy.com/services/customer-support-outsourcing/"
+Documentation = "https://github.com/ActigyBPO/actigy-qa-sampling#readme"
+"QA scorecard" = "https://actigy.com/resources/customer-support-qa-scorecard-template/"
+Source = "https://github.com/ActigyBPO/actigy-qa-sampling"
+Issues = "https://github.com/ActigyBPO/actigy-qa-sampling/issues"
+
+[project.scripts]
+actigy-qa = "actigy_qa_sampling:main"
+
+[tool.setuptools]
+py-modules = ["actigy_qa_sampling"]
